@@ -64,7 +64,7 @@ function mensagem(mudancas = {}) {
 test("mensagem de entrega com troco", () => {
   assert.equal(mensagem(), [
     "Novo pedido - Lanchonete Exemplo", "",
-    "2x X-Salada - R$ 57,00", "  + Bacon", "  Obs.: sem cebola", "",
+    "2x X-Salada", "  + Bacon", "  Obs.: sem cebola", "",
     "Subtotal: R$ 57,00", "Taxa de entrega: R$ 6,00", "Total: R$ 63,00", "",
     "Nome: Ana", "Entrega", "Endereço: Rua A, 1",
     "Pagamento: Dinheiro", "Troco para R$ 100,00 (R$ 37,00 de troco)",

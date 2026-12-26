@@ -1,7 +1,7 @@
 // Validação da finalização e texto da mensagem.
 // Fica fora da simulação para o envio real poder usar o mesmo pedido.
 
-import { calcularItem, converterParaCentavos, formatarPreco } from "./calculos.js";
+import { converterParaCentavos, formatarPreco } from "./calculos.js";
 
 export const LIMITE_NOME = 80;
 export const LIMITE_ENDERECO = 200;
@@ -43,7 +43,7 @@ export function montarMensagem({ nomeLoja, itens, totais, dados }) {
   const linhas = [`Novo pedido - ${nomeLoja}`, ""];
   for (const item of itens) {
     linhas.push(
-      `${item.quantidade}x ${item.produto.nome} - ${formatarPreco(calcularItem(item))}`,
+      `${item.quantidade}x ${item.produto.nome}`,
       ...item.adicionais.map((adicional) => `  + ${adicional.nome}`),
     );
     if (item.observacao) linhas.push(`  Obs.: ${item.observacao}`);
