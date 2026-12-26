@@ -1,0 +1,184 @@
+{
+  "loja": {
+    "nome": "Lanchonete Exemplo",
+    "fusoHorario": "America/Sao_Paulo",
+    "taxaEntregaCentavos": 600,
+    "pagamentos": [
+      { "id": "pix", "nome": "Pix", "aceitaTroco": false },
+      { "id": "cartao", "nome": "Cartão", "aceitaTroco": false },
+      { "id": "dinheiro", "nome": "Dinheiro", "aceitaTroco": true }
+    ],
+    "respostaSimulada": "Pedido recebido! Fica pronto em cerca de 40 minutos.",
+    "horarios": {
+      "domingo": [{ "abre": "18:00", "fecha": "23:00" }],
+      "segunda": [],
+      "terca": [{ "abre": "18:00", "fecha": "23:00" }],
+      "quarta": [{ "abre": "18:00", "fecha": "23:00" }],
+      "quinta": [{ "abre": "18:00", "fecha": "23:00" }],
+      "sexta": [{ "abre": "18:00", "fecha": "23:00" }],
+      "sabado": [{ "abre": "18:00", "fecha": "23:00" }]
+    }
+  },
+  "categorias": [
+    { "id": "lanches", "nome": "Lanches" },
+    { "id": "porcoes", "nome": "Porções" },
+    { "id": "bebidas", "nome": "Bebidas" },
+    { "id": "sobremesas", "nome": "Sobremesas" }
+  ],
+  "adicionais": [
+    { "id": "bacon", "nome": "Bacon", "precoCentavos": 450 },
+    { "id": "queijo", "nome": "Queijo extra", "precoCentavos": 350 },
+    { "id": "ovo", "nome": "Ovo", "precoCentavos": 250 },
+    { "id": "cheddar", "nome": "Cheddar cremoso", "precoCentavos": 400 },
+    { "id": "maionese", "nome": "Maionese da casa", "precoCentavos": 200 },
+    { "id": "calda", "nome": "Calda de chocolate", "precoCentavos": 300 }
+  ],
+  "produtos": [
+    {
+      "id": "x-burger",
+      "categoria": "lanches",
+      "nome": "X-Burger",
+      "descricao": "Pão macio, hambúrguer de 120 g e queijo derretido.",
+      "precoCentavos": 2150,
+      "imagem": "assets/produtos/x-burger.svg",
+      "textoAlternativo": "Ilustração de hambúrguer com carne e queijo",
+      "adicionais": ["bacon", "queijo", "ovo", "maionese"],
+      "esgotado": false
+    },
+    {
+      "id": "x-salada",
+      "categoria": "lanches",
+      "nome": "X-Salada",
+      "descricao": "Hambúrguer de 120 g, queijo, alface, tomate, cebola e maionese da casa.",
+      "precoCentavos": 2400,
+      "imagem": "assets/produtos/x-salada.svg",
+      "textoAlternativo": "Ilustração de hambúrguer com queijo, tomate e alface",
+      "adicionais": ["bacon", "queijo", "ovo", "maionese"],
+      "esgotado": false
+    },
+    {
+      "id": "x-bacon",
+      "categoria": "lanches",
+      "nome": "X-Bacon",
+      "descricao": "Hambúrguer de 120 g, queijo, fatias de bacon crocante e alface.",
+      "precoCentavos": 2790,
+      "imagem": "assets/produtos/x-bacon.svg",
+      "textoAlternativo": "Ilustração de hambúrguer com queijo, bacon e alface",
+      "adicionais": ["bacon", "queijo", "ovo", "maionese"],
+      "esgotado": false
+    },
+    {
+      "id": "x-frango",
+      "categoria": "lanches",
+      "nome": "X-Frango",
+      "descricao": "Filé de frango empanado, queijo, alface e tomate.",
+      "precoCentavos": 2550,
+      "imagem": "assets/produtos/x-frango.svg",
+      "textoAlternativo": "Ilustração de sanduíche de frango empanado com queijo e salada",
+      "adicionais": ["bacon", "queijo", "ovo", "maionese"],
+      "esgotado": false
+    },
+    {
+      "id": "x-vegetariano",
+      "categoria": "lanches",
+      "nome": "X-Vegetariano",
+      "descricao": "Hambúrguer de grão-de-bico, queijo, alface e tomate.",
+      "precoCentavos": 2600,
+      "imagem": "assets/produtos/x-vegetariano.svg",
+      "textoAlternativo": "Ilustração de hambúrguer de grão-de-bico com queijo e salada",
+      "adicionais": ["queijo", "ovo", "maionese"],
+      "esgotado": false
+    },
+    {
+      "id": "batata-frita",
+      "categoria": "porcoes",
+      "nome": "Batata frita",
+      "descricao": "Porção de 300 g, sequinha e crocante. Serve duas pessoas.",
+      "precoCentavos": 1890,
+      "imagem": "assets/produtos/batata-frita.svg",
+      "textoAlternativo": "Ilustração de porção de batata frita",
+      "adicionais": ["bacon", "cheddar", "maionese"],
+      "esgotado": false
+    },
+    {
+      "id": "aneis-de-cebola",
+      "categoria": "porcoes",
+      "nome": "Anéis de cebola",
+      "descricao": "Dez anéis empanados e fritos na hora.",
+      "precoCentavos": 2050,
+      "imagem": "assets/produtos/aneis-de-cebola.svg",
+      "textoAlternativo": "Ilustração de porção de anéis de cebola empanados",
+      "adicionais": ["cheddar", "maionese"],
+      "esgotado": false
+    },
+    {
+      "id": "suco-de-laranja",
+      "categoria": "bebidas",
+      "nome": "Suco de laranja",
+      "descricao": "Natural, feito na hora. Copo de 400 ml.",
+      "precoCentavos": 1050,
+      "imagem": "assets/produtos/suco-de-laranja.svg",
+      "textoAlternativo": "Ilustração de copo de suco de laranja com canudo",
+      "adicionais": [],
+      "esgotado": false
+    },
+    {
+      "id": "refrigerante-lata",
+      "categoria": "bebidas",
+      "nome": "Refrigerante em lata",
+      "descricao": "Lata de 350 ml, bem gelada.",
+      "precoCentavos": 700,
+      "imagem": "assets/produtos/refrigerante-lata.svg",
+      "textoAlternativo": "Ilustração de lata de refrigerante",
+      "adicionais": [],
+      "esgotado": false
+    },
+    {
+      "id": "agua-mineral",
+      "categoria": "bebidas",
+      "nome": "Água mineral",
+      "descricao": "Garrafa de 500 ml, sem gás.",
+      "precoCentavos": 450,
+      "imagem": "assets/produtos/agua-mineral.svg",
+      "textoAlternativo": "Ilustração de garrafa de água mineral",
+      "adicionais": [],
+      "esgotado": false
+    },
+    {
+      "id": "brownie",
+      "categoria": "sobremesas",
+      "nome": "Brownie",
+      "descricao": "Brownie de chocolate com castanhas, macio por dentro.",
+      "precoCentavos": 1290,
+      "imagem": "assets/produtos/brownie.svg",
+      "textoAlternativo": "Ilustração de brownie de chocolate com castanhas",
+      "adicionais": ["calda"],
+      "esgotado": false
+    },
+    {
+      "id": "pudim",
+      "categoria": "sobremesas",
+      "nome": "Pudim de leite",
+      "descricao": "Fatia de pudim caseiro com calda de caramelo.",
+      "precoCentavos": 1190,
+      "imagem": "assets/produtos/pudim.svg",
+      "textoAlternativo": "Ilustração de pudim com calda de caramelo",
+      "adicionais": [],
+      "esgotado": true
+    }
+  ],
+  "exemplo": {
+    "itens": [
+      { "produtoId": "x-salada", "quantidade": 2, "adicionais": ["bacon"], "observacao": "sem cebola" },
+      { "produtoId": "batata-frita", "quantidade": 1, "adicionais": [], "observacao": "" },
+      { "produtoId": "suco-de-laranja", "quantidade": 2, "adicionais": [], "observacao": "sem açúcar" }
+    ],
+    "cliente": {
+      "nome": "Cliente Exemplo",
+      "recebimento": "entrega",
+      "endereco": "Rua Exemplo, 123, Centro",
+      "pagamento": "dinheiro",
+      "troco": "150,00"
+    }
+  }
+}
