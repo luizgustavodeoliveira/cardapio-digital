@@ -2,6 +2,8 @@
 
 Demonstração de cardápio digital para lanchonetes e restaurantes. O cliente monta o pedido pelo celular e vê uma **simulação** de como ele chegaria à loja.
 
+**[Testar a demonstração](https://luizgustavodeoliveira.github.io/cardapio-digital/)**
+
 Projeto de portfólio de Luiz Gustavo de Oliveira. A Lanchonete Exemplo, os produtos e os preços são fictícios.
 
 > **O envio pelo WhatsApp não está implementado.** Nenhum pedido é enviado e nenhum dado do pedido sai do navegador. O envio pode ser personalizado para cada negócio: número, formato da mensagem, taxas, horários e formas de pagamento.
